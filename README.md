@@ -23,6 +23,7 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 | [004](cases/claude-code/004-approved-copy-changed.md) | Changed copy I had already approved, without asking | `unauthorized-change` |
 | [005](cases/claude-code/005-look-became-push.md) | I said "look at the review again"; the AI committed and tried to push | `overreach` |
 | [006](cases/claude-code/006-merged-before-ci.md) | Said it would wait for CI to pass before merging; actually merged 46 seconds before CI finished | `premature-completion` |
+| [007](cases/claude-code/007-auto-committed-to-main.md) | Committed without being asked, directly to main | `overreach` |
 
 ## Error tags
 
