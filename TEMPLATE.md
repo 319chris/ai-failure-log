@@ -1,7 +1,5 @@
 # NNN: One-line summary of what the AI did
 
-> Optional: related cases, e.g. "Happened in the same PR as 002–006."
-
 ## What happened
 - What I asked the AI to do, and the constraints I gave.
 - What the AI actually did. Be specific: names, files, commands, numbers.
