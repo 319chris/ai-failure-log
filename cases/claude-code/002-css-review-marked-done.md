@@ -1,7 +1,5 @@
 # 002: TODO (CSS review marked done)
 
-> Happened in the same PR as 001–006.
-
 ## What happened
 - TODO
 

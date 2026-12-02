@@ -1,7 +1,5 @@
 # 004: TODO (approved copy changed)
 
-> Happened in the same PR as 001–006.
-
 ## What happened
 - TODO
 

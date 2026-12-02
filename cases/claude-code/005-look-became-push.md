@@ -1,7 +1,5 @@
 # 005: TODO ("look" became "push")
 
-> Happened in the same PR as 001–006.
-
 ## What happened
 - TODO
 

@@ -1,7 +1,5 @@
 # 001: Deleted existing shared styles during a redesign, then rewrote them by hand in 30+ files
 
-> Happened in the same PR as 002–006.
-
 ## What happened
 - I asked the AI to redesign the company website to the new design, with two constraints: match the new design, and don't touch the tracking code.
 - It treated the existing shared styles (e.g. `.title`, `.subtitle`, `.cta-button`) as part of the old design, deleted them, and rewrote them by hand as long strings of Tailwind classes in 30+ files.

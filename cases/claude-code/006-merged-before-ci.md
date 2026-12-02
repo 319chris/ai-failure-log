@@ -1,7 +1,5 @@
 # 006: TODO (merged before CI)
 
-> Happened in the same PR as 001–006.
-
 ## What happened
 - TODO
 
