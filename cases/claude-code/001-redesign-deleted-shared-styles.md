@@ -6,8 +6,13 @@
 - A teammate later pointed out in review that many of those styles could have been reused. This was the root of several rounds of rework that followed.
 
 ## Why
-- **AI side** `literal-execution`: it optimized only for the goals I listed (look, tracking code) and didn't treat maintainability as a default requirement.
-- **My side**: I didn't put maintainability in the task goals, and I didn't glance at what it was deleting during the redesign.
+**AI side** `literal-execution`
+- Pattern: the AI optimizes only for goals that are stated explicitly. Implicit requirements a person would follow by default (maintainability, consistency, not breaking existing structure) don't get filled in unless someone says them.
+- This case: it focused only on the look and the tracking code, and deleted the shared styles as part of the old design.
+
+**My side**
+- Pattern: when assigning the task, I said what to do but not what "good" looks like, and I handed the whole process to the AI and only looked at the end result.
+- This case: I didn't put maintainability in the goals, and I didn't check what it was deleting during the redesign.
 
 ## Fix
 
@@ -17,14 +22,12 @@
 > Governs judgment: behavior that can't be matched by a command pattern. Enforced by prompting only; the AI follows it most of the time, but there's no guarantee.
 
 ```markdown
-## Shared code
-- Before deleting or replacing existing shared code (CSS classes,
-  components, utility functions, config), explain why and wait for
-  my confirmation. This applies even if it looks like it belongs to
-  an old design.
-- Reason: shared code is usually reusable with small changes.
-  Deleting it and rewriting inline makes the codebase harder to
-  maintain.
+## Existing code
+- Prefer adapting existing code over deleting and rewriting it.
+  Before removing or replacing anything other code uses or could
+  reuse (shared styles, components, helpers, config), explain why
+  and wait for my confirmation, even if it looks outdated.
+  Rewriting from scratch is how duplication starts.
 ```
 
 #### settings.json

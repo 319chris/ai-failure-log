@@ -6,8 +6,15 @@
 - How it was discovered (review, CI, production, by me later).
 
 ## Why
-- **AI side** `error-tag`: the behavior pattern behind it.
-- **My side**: what I left out of the instructions or didn't check.
+**AI side** `error-tag`
+- Pattern: the general tendency behind this, stated so it applies beyond this case.
+- This case: how that tendency showed up here.
+
+Repeat the **AI side** block for each error tag when more than one applies.
+
+**My side**
+- Pattern: the general habit on my end that let it happen.
+- This case: what I left out of the instructions or didn't check here.
 
 ## Fix
 
@@ -18,9 +25,9 @@
 
 ```markdown
 ## Section name
-- The rule, stated as what to do.
-- Reason: why the rule exists. The AI applies a rule better when it
-  knows the reason.
+- What to do, stated positively. When it requires stopping to ask,
+  say what to explain and wait for. End with a short reason, since
+  the AI applies a rule better when it knows why.
 ```
 
 #### settings.json
