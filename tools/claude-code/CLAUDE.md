@@ -1,5 +1,5 @@
-# 规则
+# Rules
 
-<!-- 每条规则后标注来源案例，格式：（来源：case-NNN） -->
+<!-- Tag each rule with its source case, e.g. (source: case-NNN) -->
 
-- TODO（来源：case-001）
+- TODO (source: case-001)

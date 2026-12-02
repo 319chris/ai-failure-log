@@ -1,6 +1,6 @@
-# 相信 AI 的说法之前
+# Before trusting an AI's claim
 
-- [ ] 它说"已修复 / 已测试"——有没有看到实际的命令输出？
-- [ ] 它说"某函数 / 文件 / 配置存在"——自己打开确认过吗？
-- [ ] 它说"没有其他地方用到"——自己 grep 过吗？
-- [ ] 它引用的文档 / API 行为——查过原文吗？
+- [ ] It says "fixed / tested": did I see the actual command output?
+- [ ] It says "this function / file / config exists": did I open it and check?
+- [ ] It says "nothing else uses this": did I grep for it myself?
+- [ ] It cites docs or API behavior: did I check the original source?

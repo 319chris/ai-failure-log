@@ -1,16 +1,16 @@
-# Claude Code 规则与配置
+# Claude Code rules and config
 
-## 怎么合并到本地
+## How to merge into your setup
 
-- `CLAUDE.md`：把需要的规则复制到项目根目录的 `CLAUDE.md`，或全局的 `~/.claude/CLAUDE.md`。
-- `settings.json`：把 `permissions` 部分合并进项目的 `.claude/settings.json` 或全局的 `~/.claude/settings.json`。不要整个覆盖已有配置。
+- `CLAUDE.md`: copy the rules you want into your project's root `CLAUDE.md`, or the global `~/.claude/CLAUDE.md`.
+- `settings.json`: merge the `permissions` section into your project's `.claude/settings.json` or the global `~/.claude/settings.json`. Don't overwrite your existing config wholesale.
 
-## 规则表
+## Rules
 
-| 规则 | 来源案例 |
-|------|----------|
+| Rule | Source case |
+|------|-------------|
 | TODO | [001](../../cases/2026/001-css-reuse-review.md) |
 
-## 观察到的倾向
+## Observed tendencies
 
 - TODO

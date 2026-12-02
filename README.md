@@ -1,26 +1,26 @@
 # AI Coding Postmortems
 
-记录 AI 编码助手出错的真实案例：发生了什么、为什么、之后怎么防。
+Real cases where AI coding assistants got things wrong: what happened, why, and how to prevent it next time.
 
-## 怎么读
+## How to read this repo
 
-- **想看具体翻车现场** → `cases/`，每篇独立成文：问题 + 解决方案。
-- **想直接拿规则用** → `tools/`，按工具分的规则和权限配置，每条规则都标了来源案例。
-- **想要与工具无关的核对流程** → `checklists/`。
-- **想新增案例** → 复制 `TEMPLATE.md`。
+- **Want to see what went wrong in a specific case** → `cases/`. Each case stands alone: the problem plus the fix.
+- **Want rules you can use right away** → `tools/`. Rules and permission configs grouped by tool, each rule tagged with its source case.
+- **Want tool-agnostic review steps** → `checklists/`.
+- **Want to add a case** → copy `TEMPLATE.md`.
 
-## 案例索引
+## Case index
 
-| 编号 | 标题 | 工具 | 错误标签 | 日期 |
-|------|------|------|----------|------|
-| [001](cases/2026/001-css-reuse-review.md) | CSS 复用审查 | Claude Code | TODO | 2026-12 |
+| # | Title | Tool | Error tags | Date |
+|---|-------|------|------------|------|
+| [001](cases/2026/001-css-reuse-review.md) | CSS reuse review | Claude Code | TODO | 2026-12 |
 
-## 错误标签
+## Error tags
 
-| 标签 | 含义 |
-|------|------|
-| `unverified-claim` | 声称完成/正确，但没有验证 |
-| `scope-creep` | 做了没要求做的改动 |
-| `review-misread` | 误读或过度执行 review 意见 |
-| `premature-action` | 未经确认就推送、合并或执行不可逆操作 |
-| `duplication` | 重复造轮子，没复用已有代码 |
+| Tag | Meaning |
+|-----|---------|
+| `unverified-claim` | Claimed something was done or correct without verifying it |
+| `scope-creep` | Made changes nobody asked for |
+| `review-misread` | Misread review feedback or applied it too broadly |
+| `premature-action` | Pushed, merged, or ran an irreversible action without confirmation |
+| `duplication` | Reinvented something instead of reusing existing code |

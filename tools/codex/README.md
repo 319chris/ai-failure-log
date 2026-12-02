@@ -1,14 +1,14 @@
-# Codex 规则与配置
+# Codex rules and config
 
-## 怎么合并到本地
+## How to merge into your setup
 
-把 `AGENTS.md` 中需要的规则复制到项目根目录的 `AGENTS.md`。
+Copy the rules you want from `AGENTS.md` into your project's root `AGENTS.md`.
 
-## 规则表
+## Rules
 
-| 规则 | 来源案例 |
-|------|----------|
+| Rule | Source case |
+|------|-------------|
 
-## 观察到的倾向
+## Observed tendencies
 
 - TODO

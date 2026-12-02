@@ -1,31 +1,31 @@
-# NNN-简短标题
+# NNN-short-title
 
-- **日期**：YYYY-MM-DD
-- **工具 / 模型**：
-- **错误标签**：
-- **严重程度**：低 / 中 / 高
+- **Date**: YYYY-MM-DD
+- **Tool / model**:
+- **Error tags**:
+- **Severity**: low / medium / high
 
-## 背景
+## Context
 
-当时在做什么任务，给 AI 的指令是什么。
+What task was in progress, and what instruction was given to the AI.
 
-## 发生了什么
+## What happened
 
-AI 实际做了什么。尽量贴原话、diff 或命令。
+What the AI actually did. Quote its words, diffs, or commands where possible.
 
-## 为什么是错的
+## Why it was wrong
 
-期望的行为是什么，差距在哪。
+What the expected behavior was, and where it fell short.
 
-## 根因
+## Root cause
 
-是指令不清、上下文缺失、工具权限过宽，还是模型倾向？
+Unclear instruction, missing context, overly broad tool permissions, or a model tendency?
 
-## 解决方案
+## Fix
 
-- 当场怎么修的
-- 之后加了什么规则 / 配置 / 检查项（链接到 `tools/` 或 `checklists/` 对应位置）
+- How it was fixed on the spot
+- What rule / config / checklist item was added afterward (link to the relevant place in `tools/` or `checklists/`)
 
-## 教训
+## Lesson
 
-一两句话。
+One or two sentences.

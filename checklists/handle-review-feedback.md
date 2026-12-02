@@ -1,7 +1,7 @@
-# 处理 Review 意见
+# Handling review feedback
 
-- [ ] 逐条读懂意见本身，而不是 AI 对意见的转述
-- [ ] 判断每条是否成立；不成立的写明理由，不盲改
-- [ ] 改动范围只限于意见指出的问题
-- [ ] 修改后重新跑测试 / 构建
-- [ ] 逐条回复，说明改了什么或为什么不改
+- [ ] Read each comment itself, not the AI's paraphrase of it
+- [ ] Decide whether each comment is valid; for ones that aren't, write down why instead of changing code blindly
+- [ ] Limit changes to the issues the comments actually raise
+- [ ] Re-run tests / build after the changes
+- [ ] Reply to each comment: what changed, or why it didn't

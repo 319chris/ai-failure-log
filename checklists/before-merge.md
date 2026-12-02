@@ -1,7 +1,7 @@
-# 合并前
+# Before merging
 
-- [ ] 自己完整看过一遍 diff，没有只看 AI 的总结
-- [ ] 没有夹带无关改动
-- [ ] CI 全绿，失败的不是被跳过或删掉的
-- [ ] 本地实际运行过改动涉及的功能
-- [ ] 合并由我亲手点，不交给 AI
+- [ ] Read the full diff myself, not just the AI's summary
+- [ ] No unrelated changes slipped in
+- [ ] CI is green, and nothing passed because it was skipped or deleted
+- [ ] Actually ran the affected functionality locally
+- [ ] I click merge myself; the AI doesn't
