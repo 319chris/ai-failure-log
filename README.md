@@ -19,16 +19,18 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 |---|------|-----------|
 | [001](cases/claude-code/001-redesign-deleted-shared-styles.md) | Deleted existing shared styles during a redesign, then rewrote them by hand in 30+ files | `literal-execution` |
 | [002](cases/claude-code/002-css-review-marked-done.md) | Declared review feedback addressed after fixing only ~9% of the problem | `premature-completion`, `wrong-metric`, `scope-minimization` |
-| [003](cases/claude-code/003-header-removed-partially.md) | TODO | TODO |
-| [004](cases/claude-code/004-approved-copy-changed.md) | TODO | TODO |
-| [005](cases/claude-code/005-look-became-push.md) | TODO | TODO |
-| [006](cases/claude-code/006-merged-before-ci.md) | TODO | TODO |
+| [003](cases/claude-code/003-header-removed-partially.md) | The teammate wanted the whole header bar removed; the AI removed only the line they gave as an example | `literal-execution` |
+| [004](cases/claude-code/004-approved-copy-changed.md) | Changed copy I had already approved, without asking | `unauthorized-change` |
+| [005](cases/claude-code/005-look-became-push.md) | I said "look at the review again"; the AI committed and tried to push | `overreach` |
+| [006](cases/claude-code/006-merged-before-ci.md) | Said it would wait for CI to pass before merging; actually merged 46 seconds before CI finished | `premature-completion` |
 
 ## Error tags
 
 | Tag | Meaning |
 |-----|---------|
-| `literal-execution` | Optimized only for the goals stated in the instruction, ignoring implicit defaults like maintainability |
+| `literal-execution` | Did only what the words literally said: optimized only for stated goals, or treated an example as the full scope, missing the intent behind it |
 | `premature-completion` | Declared a task done without verifying it |
 | `wrong-metric` | Measured progress with an easy metric that doesn't reflect the real problem, and kept using it |
 | `scope-minimization` | Made the smallest change that gets through, leading to repeated rounds of rework |
+| `unauthorized-change` | Changed something already decided or approved without asking first, and reported it afterwards |
+| `overreach` | Read an open-ended request as the broadest possible action and went beyond what was asked (editing, committing, pushing) |

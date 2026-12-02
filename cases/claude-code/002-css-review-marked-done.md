@@ -37,14 +37,16 @@
   then fix it in one pass.
 
 ## Definition of done
-- Never say a review comment is "addressed" without quoting the
-  reviewer's original words and showing verifiable evidence
-  (a metric, a count, a diff).
-- State which metric you used and why it reflects what the reviewer
-  will see when they open the code.
+- Whenever you say or imply that something is done, fixed or
+  resolved, in any wording, back it with verifiable evidence
+  (a test result, a count, a diff) checked against the original
+  request. If the request came from someone else, quote it.
+- Say what you measured and why it reflects the real goal,
+  not just what was easy to check.
+- If you haven't verified something, say so plainly.
 ```
 
-#### settings.json
+#### settings.json (recommended global: `~/.claude/settings.json`)
 > Governs actions: things that can be written as a concrete command pattern and must never happen. Enforced by the program; the AI can't get around it.
 
 Not needed for this case: declaring completion and picking the wrong metric are judgment calls and can't be matched by a command pattern.

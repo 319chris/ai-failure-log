@@ -30,18 +30,28 @@ Repeat the **AI side** block for each error tag when more than one applies.
   the AI applies a rule better when it knows why.
 ```
 
-#### settings.json
+#### settings.json (recommended global: `~/.claude/settings.json`)
 > Governs actions: things that can be written as a concrete command pattern and must never happen. Enforced by the program; the AI can't get around it.
 
+Use one of these three forms:
+
+**A. This case adds a rule.**
+
+Add this at the top level of your existing config, alongside the other fields:
+
 ```json
-{
-  "permissions": {
-    "deny": ["Bash(example-command:*)"]
-  }
+"permissions": {
+  "deny": [
+    "Bash(example-command:*)"
+  ]
 }
 ```
 
-Or, if it doesn't apply: "Not needed for this case: <why it can't be matched by a command pattern>."
+After the change, type `/permissions` in Claude Code and confirm the rule appears in the deny list.
+
+**B. The rule is already in another case.** "Block <action>: see the config in [NNN](NNN-slug.md) (`Bash(example-command:*)`)."
+
+**C. It doesn't apply.** "Not needed for this case: <why it can't be matched by a command pattern>."
 
 ### For me
 - What I'll put in the task instructions next time.

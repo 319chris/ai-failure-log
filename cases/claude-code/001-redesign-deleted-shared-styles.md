@@ -30,7 +30,7 @@
   Rewriting from scratch is how duplication starts.
 ```
 
-#### settings.json
+#### settings.json (recommended global: `~/.claude/settings.json`)
 > Governs actions: things that can be written as a concrete command pattern and must never happen. Enforced by the program; the AI can't get around it.
 
 Not needed for this case: deleting shared code is a judgment call and can't be matched by a command pattern.
