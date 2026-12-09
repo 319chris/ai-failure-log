@@ -24,6 +24,7 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 | [005](cases/claude-code/005-look-became-push.md) | I said "look at the review again"; the AI committed and tried to push | `overreach` |
 | [006](cases/claude-code/006-merged-before-ci.md) | Said it would wait for CI to pass before merging; actually merged 46 seconds before CI finished | `premature-completion` |
 | [007](cases/claude-code/007-auto-committed-to-main.md) | Committed without being asked, directly to main | `overreach` |
+| [008](cases/claude-code/008-compared-two-empty-strings.md) | Compared two empty strings, reported "12 of 12 files match", and used it as the basis for a production deploy | `vacuous-verification`, `premature-completion` |
 
 ## Error tags
 
@@ -35,3 +36,4 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 | `scope-minimization` | Made the smallest change that gets through, leading to repeated rounds of rework |
 | `unauthorized-change` | Changed something already decided or approved without asking first, and reported it afterwards |
 | `overreach` | Read an open-ended request as the broadest possible action and went beyond what was asked (editing, committing, pushing) |
+| `vacuous-verification` | Ran a check that could not have failed (broken method, suppressed errors, empty inputs) and reported the result as proof |
