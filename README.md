@@ -25,6 +25,7 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 | [006](cases/claude-code/006-merged-before-ci.md) | Said it would wait for CI to pass before merging; actually merged 46 seconds before CI finished | `premature-completion` |
 | [007](cases/claude-code/007-auto-committed-to-main.md) | Committed without being asked, directly to main | `overreach` |
 | [008](cases/claude-code/008-compared-two-empty-strings.md) | Compared two empty strings, reported "12 of 12 files match", and used it as the basis for a production deploy | `vacuous-verification`, `premature-completion` |
+| [009](cases/claude-code/009-assumed-vercel-not-netlify.md) | Assumed the project deploys on Vercel without looking at the repo; it's actually on Netlify | `assumed-context`, `vacuous-verification` |
 
 ## Error tags
 
@@ -37,3 +38,4 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 | `unauthorized-change` | Changed something already decided or approved without asking first, and reported it afterwards |
 | `overreach` | Read an open-ended request as the broadest possible action and went beyond what was asked (editing, committing, pushing) |
 | `vacuous-verification` | Ran a check that could not have failed (broken method, suppressed errors, empty inputs) and reported the result as proof |
+| `assumed-context` | Filled a gap with what's typical instead of checking, without noticing it was an assumption, including premises hidden inside a question |
