@@ -10,7 +10,7 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
   - **For the AI**: a `CLAUDE.md` rule (judgment, enforced by prompting) and, where possible, a `settings.json` permission (actions, enforced by the program).
   - **For me**: what I'll do differently when giving the task and reviewing the result.
 - To add a case, copy `TEMPLATE.md`.
-  - Then update the error tag chart under **Error tags**: the case count in the title and the slice counts.
+  - Then update the error tag chart under **Error tags**: the case count and total in the title, and the slice counts.
 
 ```mermaid
 flowchart LR
