@@ -10,7 +10,7 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
   - **For the AI**: a `CLAUDE.md` rule (judgment, enforced by prompting) and, where possible, a `settings.json` permission (actions, enforced by the program).
   - **For me**: what I'll do differently when giving the task and reviewing the result.
 - To add a case, copy `TEMPLATE.md`.
-  - Then update the error tag chart under **Error tags**: the case count in the title and the bar counts.
+  - Then update the error tag chart under **Error tags**: the case count in the title and the slice counts.
 
 ```mermaid
 flowchart LR
@@ -44,11 +44,16 @@ flowchart LR
 ## Error tags
 
 ```mermaid
-xychart-beta
-  title "Error tags across 9 cases"
-  x-axis ["premature-completion", "literal-execution", "overreach", "vacuous-verification", "assumed-context", "scope-minimization", "unauthorized-change", "wrong-metric"]
-  y-axis "Cases" 0 --> 3
-  bar [3, 2, 2, 2, 1, 1, 1, 1]
+pie showData
+  title Error tag uses across 9 cases (13 total)
+  "premature-completion" : 3
+  "literal-execution" : 2
+  "overreach" : 2
+  "vacuous-verification" : 2
+  "assumed-context" : 1
+  "scope-minimization" : 1
+  "unauthorized-change" : 1
+  "wrong-metric" : 1
 ```
 
 | Tag | Meaning |
