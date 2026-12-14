@@ -44,7 +44,7 @@ flowchart LR
 ## Error tags
 
 ```mermaid
-xychart-beta horizontal
+xychart-beta
   title "Error tags across 9 cases"
   x-axis ["premature-completion", "literal-execution", "overreach", "vacuous-verification", "assumed-context", "scope-minimization", "unauthorized-change", "wrong-metric"]
   y-axis "Cases" 0 --> 3
