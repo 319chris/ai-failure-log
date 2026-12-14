@@ -10,6 +10,20 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
   - **For the AI**: a `CLAUDE.md` rule (judgment, enforced by prompting) and, where possible, a `settings.json` permission (actions, enforced by the program).
   - **For me**: what I'll do differently when giving the task and reviewing the result.
 - To add a case, copy `TEMPLATE.md`.
+  - Then update the error tag chart under **Error tags**: the case count in the title and the bar counts.
+
+```mermaid
+flowchart LR
+  A[What happened] --> B[Why]
+  B --> B1["AI side<br/>(error tags)"]
+  B --> B2[My side]
+  B1 --> C[Fix]
+  B2 --> C
+  C --> D[For the AI]
+  C --> E[For me]
+  D --> D1["CLAUDE.md<br/>judgment, enforced by prompting"]
+  D --> D2["settings.json<br/>actions, enforced by the program"]
+```
 
 ## Case index
 
@@ -28,6 +42,14 @@ Real cases where AI coding assistants got things wrong: what happened, why, and 
 | [009](cases/claude-code/009-assumed-vercel-not-netlify.md) | Assumed the project deploys on Vercel without looking at the repo; it's actually on Netlify | `assumed-context`, `vacuous-verification` |
 
 ## Error tags
+
+```mermaid
+xychart-beta horizontal
+  title "Error tags across 9 cases"
+  x-axis ["premature-completion", "literal-execution", "overreach", "vacuous-verification", "assumed-context", "scope-minimization", "unauthorized-change", "wrong-metric"]
+  y-axis "Cases" 0 --> 3
+  bar [3, 2, 2, 2, 1, 1, 1, 1]
+```
 
 | Tag | Meaning |
 |-----|---------|
